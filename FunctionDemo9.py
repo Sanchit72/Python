@@ -1,0 +1,17 @@
+# One Function can call another function
+
+def fun():
+    print("Inside Fun")
+    
+def gun():
+    print("Inside gun")
+    
+def main():
+    fun()
+    gun()
+    
+#Starter
+if __name__ == "__main__":
+    main()
+    
+    
